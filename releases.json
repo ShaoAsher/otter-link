@@ -1,13 +1,18 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "repo": "ShaoAsher/otter-link",
   "releasesPage": "https://github.com/ShaoAsher/otter-link/releases",
   "downloads": {
-    "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.dmg",
-    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.zip",
-    "android": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-android-arm64.apk"
+    "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.5/OtterLink-macos-arm64.dmg",
+    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.5/OtterLink-macos-arm64.zip",
+    "android": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.5/OtterLink-android-arm64.apk"
   },
   "changelog": [
+    {
+      "version": "2.0.5",
+      "date": "2026-12-04",
+      "zh": "重构 macOS 与移动端节点分组及订阅源卡片视觉层级；修复双端实时流量平滑与后台恢复；升级小獭 AI 模型卡片、测试连接与自动滚底；新增关于页面新版本检测与双官网入口；优化 Android 防黑屏启动图与常驻通知。"
+    },
     {
       "version": "2.0.4",
       "date": "2026-12-04",

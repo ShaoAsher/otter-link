@@ -4,7 +4,8 @@
   "releasesPage": "https://github.com/ShaoAsher/otter-link/releases",
   "downloads": {
     "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.dmg",
-    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.zip"
+    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.zip",
+    "android": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-android-arm64.apk"
   },
   "changelog": [
     {

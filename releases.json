@@ -1,12 +1,17 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "repo": "ShaoAsher/otter-link",
   "releasesPage": "https://github.com/ShaoAsher/otter-link/releases",
   "downloads": {
-    "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.3/OtterLink-macos-arm64.dmg",
-    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.3/OtterLink-macos-arm64.zip"
+    "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.dmg",
+    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.4/OtterLink-macos-arm64.zip"
   },
   "changelog": [
+    {
+      "version": "2.0.4",
+      "date": "2026-12-04",
+      "zh": "修复 TUN 模式跨权限检测 root 进程存活误判「内核退出」的问题，并适配 sing-box 1.14 规则集字段消除弃用警告；日志全面精简降噪，支持分类分组、重复折叠与历史会话查看。"
+    },
     {
       "version": "2.0.3",
       "date": "2026-12-03",

@@ -1,13 +1,18 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "repo": "ShaoAsher/otter-link",
   "releasesPage": "https://github.com/ShaoAsher/otter-link/releases",
   "downloads": {
-    "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.5/OtterLink-macos-arm64.dmg",
-    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.5/OtterLink-macos-arm64.zip",
-    "android": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.5/OtterLink-android-arm64.apk"
+    "macos": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.6/OtterLink-macos-arm64.dmg",
+    "macos_zip": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.6/OtterLink-macos-arm64.zip",
+    "android": "https://github.com/ShaoAsher/otter-link/releases/download/v2.0.6/OtterLink-android-arm64.apk"
   },
   "changelog": [
+    {
+      "version": "2.0.6",
+      "date": "2026-12-05",
+      "zh": "默认监听端口迁移至 7897，接通后自动检测并更新终端配置文件中过期的本机代理端口；修复 macOS TUN 模式 OAuth 授权失败与节点三列留空问题。"
+    },
     {
       "version": "2.0.5",
       "date": "2026-12-04",
